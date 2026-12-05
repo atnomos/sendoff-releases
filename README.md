@@ -4,7 +4,7 @@ Right-click a photo or video, choose **Post to X**, and a window opens with it a
 
 **[Download Sendoff.exe](https://github.com/atnomos/sendoff-releases/releases/download/v0.1-alpha/Sendoff.exe)**
 
-This alpha is not signed, so Windows may warn of an unknown publisher: **More info**, then **Run anyway**. It has not yet been confirmed on a Windows PC.
+This alpha is not signed, so Windows may warn of an unknown publisher: **More info**, then **Run anyway**. It passed automated tests on a Windows build machine, but has not yet been tried on anyone's own PC.
 
 On Windows 11, Post to X is under **Show more options**. Remove Sendoff from Settings > Apps.
 
